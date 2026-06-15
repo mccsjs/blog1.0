@@ -17,7 +17,7 @@
     "babel-preset-es2015": "^6.24.1",
     "hexo": "^8.1.2",
     "hexo-abbrlink": "^2.2.1",
-    "hexo-bilibili-bangumi": "^2.0.4",
+    "hexo-bilibili-bangumi": "^2.1.7",
     "hexo-blog-encrypt": "^4.0.1",
     "hexo-butterfly-envelope": "^1.0.15",
     "hexo-butterfly-swiper": "^1.0.12",
